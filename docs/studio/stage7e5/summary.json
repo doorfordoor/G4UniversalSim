@@ -1,0 +1,28 @@
+{
+  "stage": "7E-5",
+  "date": "2026-12-25",
+  "scope": "Studio tuning and receipt UI",
+  "backend_changed": false,
+  "transport_changed": false,
+  "frontend_tests": {
+    "passed": 158,
+    "skipped": 6,
+    "failed": 0
+  },
+  "replayed": {
+    "jobs": 88,
+    "cases": 883,
+    "negative_checks": 16
+  },
+  "live": {
+    "isolated_workspaces": 2,
+    "accounts": 1,
+    "submitted_jobs": 1,
+    "cases": 2,
+    "primaries": 64,
+    "verified_primary_energy": true,
+    "paired_position_and_direction": true,
+    "observed_step_counts_match": true
+  },
+  "claim": "Parameter evidence only. No device response calibration."
+}
